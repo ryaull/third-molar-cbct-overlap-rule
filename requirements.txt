@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+pillow
+openpyxl
+matplotlib
+torch
+timm

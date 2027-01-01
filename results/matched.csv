@@ -1,0 +1,5 @@
+model,rule,AI avoids at the same sensitivity,"AI minus rule, points"
+radiograph + automatic outlines,automatic,7.0 (5.1 to 9.1),-0.7 (-2.4 to 1.0)
+radiograph + hand outlines,hand-drawn,8.6 (6.4 to 10.8),0.0 (-1.6 to 1.4)
+radiograph only,automatic,3.2 (1.7 to 4.7),-4.5 (-6.2 to -2.9)
+radiograph + automatic outlines,released feature,1.6 (0.7 to 4.8),-4.0 (-5.5 to -1.0)

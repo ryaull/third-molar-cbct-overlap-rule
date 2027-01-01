@@ -1,0 +1,4 @@
+model,AUC,AUC where outlines overlap,Brier,calibration slope
+radiograph + automatic outlines,0.817 (0.786 to 0.848),0.767 (0.732 to 0.805),0.137 (0.121 to 0.155),1.01
+radiograph + hand outlines,0.827 (0.798 to 0.857),0.781 (0.746 to 0.817),0.130 (0.114 to 0.147),1.06
+radiograph only,0.719 (0.688 to 0.749),0.713 (0.675 to 0.748),0.167 (0.152 to 0.183),1.07

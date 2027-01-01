@@ -1,0 +1,7 @@
+contact_data/
+work/
+*.zip
+*.pt
+*.npy
+*.npz
+__pycache__/
