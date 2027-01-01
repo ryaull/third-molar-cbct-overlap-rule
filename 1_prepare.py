@@ -53,7 +53,6 @@ def decode(m):
 
 side, T, K = zip(*[decode(m) for m in M])
 T, K, flip = np.stack(T), np.stack(K), np.array(side) == "A"
-np.savez_compressed(work("original.npz"), X=X, T=T, K=K)    # only for the example figure
 for A in (X, T, K):
     A[flip] = A[flip][:, :, ::-1].copy()
 np.savez_compressed(work("prepared.npz"), X=X, T=T, K=K)

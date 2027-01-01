@@ -1,4 +1,4 @@
-"""Draw Figures 2 and 3 from the files in results/. Figure 1 uses dataset images, so it is not stored here."""
+"""Draw Figures 2 and 3 from the files in results/. Figure 1 is drawn by draw_fig1.py."""
 import re
 import numpy as np, pandas as pd
 import matplotlib; matplotlib.use("Agg")

@@ -19,6 +19,8 @@ Both methods use outlines drawn automatically. With both set to catch 98.7% of c
 fewer scans than the rule (95% interval: 2.4 fewer to 1.0 more). The AI did about as well as the two radiologists
 in the original study.
 
+![Why overlap on an X-ray does not always mean contact](figures/fig1_schematic.png)
+
 ![Scans avoided and ROC curves](figures/fig2_scans_avoided.png)
 
 ## Check the numbers in a minute
